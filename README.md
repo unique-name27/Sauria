@@ -127,3 +127,7 @@ and are easy to change:
 
 Designasaurus was published by Britannica Software. This is an independent fan remake
 and has no connection to the original publisher.
+
+## License
+
+Free to use for noncommercial purposes under the [PolyForm Noncommercial License 1.0.0](LICENSE). Parts made by others keep their own licenses.
